@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 156" width="512pt" height="156pt">
+<rect width="512" height="156" fill="#ffffff"/>
+<line x1="28" y1="80.66666666666667" x2="156" y2="80.66666666666667" stroke="#cfcfcf" stroke-width="0.4" stroke-dasharray="1.5 2"/><text x="25" y="83.26666666666667" text-anchor="end" fill="#6b6b6b" font-family="Times New Roman, Times, serif" font-size="8">0.1</text>
+<line x1="28" y1="53.333333333333336" x2="156" y2="53.333333333333336" stroke="#cfcfcf" stroke-width="0.4" stroke-dasharray="1.5 2"/><text x="25" y="55.93333333333334" text-anchor="end" fill="#6b6b6b" font-family="Times New Roman, Times, serif" font-size="8">0.2</text>
+<line x1="28" y1="26" x2="156" y2="26" stroke="#cfcfcf" stroke-width="0.4" stroke-dasharray="1.5 2"/><text x="25" y="28.6" text-anchor="end" fill="#6b6b6b" font-family="Times New Roman, Times, serif" font-size="8">0.3</text>
+<line x1="28" y1="108" x2="156" y2="108" stroke="#1a1a1a" stroke-width="0.6"/>
+<line x1="28" y1="108" x2="28" y2="26" stroke="#1a1a1a" stroke-width="0.6"/>
+<line x1="28" y1="108" x2="28" y2="110.5" stroke="#6b6b6b" stroke-width="0.5"/><text x="28" y="118" text-anchor="middle" fill="#6b6b6b" font-family="Times New Roman, Times, serif" font-size="8">$0.00</text>
+<line x1="70.66666666666667" y1="108" x2="70.66666666666667" y2="110.5" stroke="#6b6b6b" stroke-width="0.5"/><text x="70.66666666666667" y="118" text-anchor="middle" fill="#6b6b6b" font-family="Times New Roman, Times, serif" font-size="8">$0.02</text>
+<line x1="113.33333333333334" y1="108" x2="113.33333333333334" y2="110.5" stroke="#6b6b6b" stroke-width="0.5"/><text x="113.33333333333334" y="118" text-anchor="middle" fill="#6b6b6b" font-family="Times New Roman, Times, serif" font-size="8">$0.04</text>
+<line x1="156" y1="108" x2="156" y2="110.5" stroke="#6b6b6b" stroke-width="0.5"/><text x="156" y="118" text-anchor="middle" fill="#6b6b6b" font-family="Times New Roman, Times, serif" font-size="8">$0.06</text>
+<text x="92" y="128" text-anchor="middle" fill="#1a1a1a" font-family="Times New Roman, Times, serif" font-size="8">Cost per book (USD)</text>
+
+<text x="28" y="18" fill="#1a1a1a" font-family="Times New Roman, Times, serif" font-size="8">(a) Judged arc drift, lower is better</text>
+<line x1="59.357721600000005" y1="74.51666666666667" x2="58.9272768" y2="73.83333333333334" stroke="#cfcfcf" stroke-width="0.6"/><line x1="58.9272768" y1="73.83333333333334" x2="93.423376" y2="59.9388888888889" stroke="#cfcfcf" stroke-width="0.6"/><line x1="93.423376" y1="59.9388888888889" x2="117.78682239999998" y2="70.53055555555557" stroke="#cfcfcf" stroke-width="0.6"/>
+<line x1="59.357721600000005" y1="83.85740722383764" x2="59.357721600000005" y2="65.17592610949569" stroke="#8e99a6" stroke-width="0.9"/><circle cx="59.357721600000005" cy="74.51666666666667" r="2.4" fill="#8e99a6" stroke="#fff" stroke-width="0.5"/>
+<line x1="58.9272768" y1="79.79049522283893" x2="58.9272768" y2="67.87617144382776" stroke="#2a78d6" stroke-width="0.9"/><circle cx="58.9272768" cy="73.83333333333334" r="2.4" fill="#2a78d6" stroke="#fff" stroke-width="0.5"/>
+<line x1="93.423376" y1="68.75970403463313" x2="93.423376" y2="51.11807374314466" stroke="#d9822b" stroke-width="0.9"/><circle cx="93.423376" cy="59.9388888888889" r="2.4" fill="#d9822b" stroke="#fff" stroke-width="0.5"/>
+<line x1="117.78682239999998" y1="79.10253879194481" x2="117.78682239999998" y2="61.958572319166315" stroke="#b03a2e" stroke-width="0.9"/><circle cx="117.78682239999998" cy="70.53055555555557" r="2.4" fill="#b03a2e" stroke="#fff" stroke-width="0.5"/>
+<line x1="198" y1="87.5" x2="326" y2="87.5" stroke="#cfcfcf" stroke-width="0.4" stroke-dasharray="1.5 2"/><text x="195" y="90.1" text-anchor="end" fill="#6b6b6b" font-family="Times New Roman, Times, serif" font-size="8">0.1</text>
+<line x1="198" y1="67" x2="326" y2="67" stroke="#cfcfcf" stroke-width="0.4" stroke-dasharray="1.5 2"/><text x="195" y="69.6" text-anchor="end" fill="#6b6b6b" font-family="Times New Roman, Times, serif" font-size="8">0.2</text>
+<line x1="198" y1="46.49999999999999" x2="326" y2="46.49999999999999" stroke="#cfcfcf" stroke-width="0.4" stroke-dasharray="1.5 2"/><text x="195" y="49.099999999999994" text-anchor="end" fill="#6b6b6b" font-family="Times New Roman, Times, serif" font-size="8">0.3</text>
+<line x1="198" y1="26" x2="326" y2="26" stroke="#cfcfcf" stroke-width="0.4" stroke-dasharray="1.5 2"/><text x="195" y="28.6" text-anchor="end" fill="#6b6b6b" font-family="Times New Roman, Times, serif" font-size="8">0.4</text>
+<line x1="198" y1="108" x2="326" y2="108" stroke="#1a1a1a" stroke-width="0.6"/>
+<line x1="198" y1="108" x2="198" y2="26" stroke="#1a1a1a" stroke-width="0.6"/>
+<line x1="198" y1="108" x2="198" y2="110.5" stroke="#6b6b6b" stroke-width="0.5"/><text x="198" y="118" text-anchor="middle" fill="#6b6b6b" font-family="Times New Roman, Times, serif" font-size="8">$0.00</text>
+<line x1="240.66666666666669" y1="108" x2="240.66666666666669" y2="110.5" stroke="#6b6b6b" stroke-width="0.5"/><text x="240.66666666666669" y="118" text-anchor="middle" fill="#6b6b6b" font-family="Times New Roman, Times, serif" font-size="8">$0.02</text>
+<line x1="283.33333333333337" y1="108" x2="283.33333333333337" y2="110.5" stroke="#6b6b6b" stroke-width="0.5"/><text x="283.33333333333337" y="118" text-anchor="middle" fill="#6b6b6b" font-family="Times New Roman, Times, serif" font-size="8">$0.04</text>
+<line x1="326" y1="108" x2="326" y2="110.5" stroke="#6b6b6b" stroke-width="0.5"/><text x="326" y="118" text-anchor="middle" fill="#6b6b6b" font-family="Times New Roman, Times, serif" font-size="8">$0.06</text>
+<text x="262" y="128" text-anchor="middle" fill="#1a1a1a" font-family="Times New Roman, Times, serif" font-size="8">Cost per book (USD)</text>
+
+<text x="198" y="18" fill="#1a1a1a" font-family="Times New Roman, Times, serif" font-size="8">(b) Contradictions per 1,000 words</text>
+<line x1="229.3577216" y1="68.55413640164832" x2="228.92727680000002" y2="62.761967255149" stroke="#cfcfcf" stroke-width="0.6"/><line x1="228.92727680000002" y1="62.761967255149" x2="263.423376" y2="66.85894951755282" stroke="#cfcfcf" stroke-width="0.6"/><line x1="263.423376" y1="66.85894951755282" x2="287.7868224" y2="73.80944579723722" stroke="#cfcfcf" stroke-width="0.6"/>
+<line x1="229.3577216" y1="85.77219074329683" x2="229.3577216" y2="51.33608205999979" stroke="#8e99a6" stroke-width="0.9"/><circle cx="229.3577216" cy="68.55413640164832" r="2.4" fill="#8e99a6" stroke="#fff" stroke-width="0.5"/>
+<line x1="228.92727680000002" y1="82.8259458430436" x2="228.92727680000002" y2="42.69798866725442" stroke="#2a78d6" stroke-width="0.9"/><circle cx="228.92727680000002" cy="62.761967255149" r="2.4" fill="#2a78d6" stroke="#fff" stroke-width="0.5"/>
+<line x1="263.423376" y1="98.68327852800863" x2="263.423376" y2="35.034620507097" stroke="#d9822b" stroke-width="0.9"/><circle cx="263.423376" cy="66.85894951755282" r="2.4" fill="#d9822b" stroke="#fff" stroke-width="0.5"/>
+<line x1="287.7868224" y1="80.80498829508193" x2="287.7868224" y2="66.8139032993925" stroke="#b03a2e" stroke-width="0.9"/><circle cx="287.7868224" cy="73.80944579723722" r="2.4" fill="#b03a2e" stroke="#fff" stroke-width="0.5"/>
+<line x1="368" y1="80.66666666666667" x2="496" y2="80.66666666666667" stroke="#cfcfcf" stroke-width="0.4" stroke-dasharray="1.5 2"/><text x="365" y="83.26666666666667" text-anchor="end" fill="#6b6b6b" font-family="Times New Roman, Times, serif" font-size="8">0.2</text>
+<line x1="368" y1="53.333333333333336" x2="496" y2="53.333333333333336" stroke="#cfcfcf" stroke-width="0.4" stroke-dasharray="1.5 2"/><text x="365" y="55.93333333333334" text-anchor="end" fill="#6b6b6b" font-family="Times New Roman, Times, serif" font-size="8">0.4</text>
+<line x1="368" y1="26" x2="496" y2="26" stroke="#cfcfcf" stroke-width="0.4" stroke-dasharray="1.5 2"/><text x="365" y="28.6" text-anchor="end" fill="#6b6b6b" font-family="Times New Roman, Times, serif" font-size="8">0.6</text>
+<line x1="368" y1="108" x2="496" y2="108" stroke="#1a1a1a" stroke-width="0.6"/>
+<line x1="368" y1="108" x2="368" y2="26" stroke="#1a1a1a" stroke-width="0.6"/>
+<line x1="368" y1="108" x2="368" y2="110.5" stroke="#6b6b6b" stroke-width="0.5"/><text x="368" y="118" text-anchor="middle" fill="#6b6b6b" font-family="Times New Roman, Times, serif" font-size="8">$0.00</text>
+<line x1="410.6666666666667" y1="108" x2="410.6666666666667" y2="110.5" stroke="#6b6b6b" stroke-width="0.5"/><text x="410.6666666666667" y="118" text-anchor="middle" fill="#6b6b6b" font-family="Times New Roman, Times, serif" font-size="8">$0.02</text>
+<line x1="453.33333333333337" y1="108" x2="453.33333333333337" y2="110.5" stroke="#6b6b6b" stroke-width="0.5"/><text x="453.33333333333337" y="118" text-anchor="middle" fill="#6b6b6b" font-family="Times New Roman, Times, serif" font-size="8">$0.04</text>
+<line x1="496" y1="108" x2="496" y2="110.5" stroke="#6b6b6b" stroke-width="0.5"/><text x="496" y="118" text-anchor="middle" fill="#6b6b6b" font-family="Times New Roman, Times, serif" font-size="8">$0.06</text>
+<text x="432" y="128" text-anchor="middle" fill="#1a1a1a" font-family="Times New Roman, Times, serif" font-size="8">Cost per book (USD)</text>
+
+<text x="368" y="18" fill="#1a1a1a" font-family="Times New Roman, Times, serif" font-size="8">(c) Score 𝓛, higher is better</text>
+<line x1="399.3577216" y1="82.88133150464347" x2="398.9272768" y2="80.09957773629145" stroke="#cfcfcf" stroke-width="0.6"/><line x1="398.9272768" y1="80.09957773629145" x2="433.423376" y2="77.3264833924446" stroke="#cfcfcf" stroke-width="0.6"/><line x1="433.423376" y1="77.3264833924446" x2="457.7868224" y2="52.674011055378" stroke="#cfcfcf" stroke-width="0.6"/>
+<line x1="399.3577216" y1="91.60808466810376" x2="399.3577216" y2="74.1545783411832" stroke="#8e99a6" stroke-width="0.9"/><circle cx="399.3577216" cy="82.88133150464347" r="2.4" fill="#8e99a6" stroke="#fff" stroke-width="0.5"/>
+<line x1="398.9272768" y1="84.45417235084406" x2="398.9272768" y2="75.74498312173887" stroke="#2a78d6" stroke-width="0.9"/><circle cx="398.9272768" cy="80.09957773629145" r="2.4" fill="#2a78d6" stroke="#fff" stroke-width="0.5"/>
+<line x1="433.423376" y1="83.22785137551473" x2="433.423376" y2="71.42511540937446" stroke="#d9822b" stroke-width="0.9"/><circle cx="433.423376" cy="77.3264833924446" r="2.4" fill="#d9822b" stroke="#fff" stroke-width="0.5"/>
+<line x1="457.7868224" y1="65.58317601283059" x2="457.7868224" y2="39.76484609792543" stroke="#b03a2e" stroke-width="0.9"/><circle cx="457.7868224" cy="52.674011055378" r="2.4" fill="#b03a2e" stroke="#fff" stroke-width="0.5"/>
+<circle cx="150" cy="146" r="2.4" fill="#8e99a6"/><text x="157" y="148.8" fill="#1a1a1a" font-family="Times New Roman, Times, serif" font-size="8">Open loop</text>
+<circle cx="212" cy="146" r="2.4" fill="#2a78d6"/><text x="219" y="148.8" fill="#1a1a1a" font-family="Times New Roman, Times, serif" font-size="8">Feedback</text>
+<circle cx="274" cy="146" r="2.4" fill="#d9822b"/><text x="281" y="148.8" fill="#1a1a1a" font-family="Times New Roman, Times, serif" font-size="8">Best of 2</text>
+<circle cx="336" cy="146" r="2.4" fill="#b03a2e"/><text x="343" y="148.8" fill="#1a1a1a" font-family="Times New Roman, Times, serif" font-size="8">Best of 3</text>
+</svg>

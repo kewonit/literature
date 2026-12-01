@@ -1,0 +1,12 @@
+# Cloudflare Tunnel configuration for literature.edbn.me.
+# Copy to ~/.cloudflared/config.yml and replace <TUNNEL-ID> with the id that
+# `cloudflared tunnel create literature` prints. See deploy/README.md.
+tunnel: literature
+credentials-file: /home/literature/.cloudflared/<TUNNEL-ID>.json
+
+ingress:
+  # Every request for the public name goes to the Next.js server on this machine.
+  - hostname: literature.edbn.me
+    service: http://localhost:3000
+  # Anything else that reaches the tunnel is refused.
+  - service: http_status:404

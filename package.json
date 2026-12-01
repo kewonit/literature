@@ -1,0 +1,50 @@
+{
+  "name": "literature",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -k -n web,worker -c gray,magenta \"next dev\" \"tsx watch worker/index.ts\"",
+    "build": "next build",
+    "start": "concurrently -k -n web,worker -c gray,magenta \"next start\" \"NODE_ENV=production tsx worker/index.ts\"",
+    "worker": "tsx worker/index.ts",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "test": "LITERATURE_DATA_DIR=${LITERATURE_DATA_DIR:-$(mktemp -d)} tsx --test \"lib/**/*.test.ts\" \"lib/*.test.ts\"",
+    "db:generate": "drizzle-kit generate",
+    "seed": "tsx scripts/seed.ts",
+    "rescore": "tsx scripts/rescore.ts",
+    "ste": "tsx scripts/ste-report.ts",
+    "ste:fix": "tsx scripts/ste-fix.ts",
+    "experiment": "LITERATURE_DATA_DIR=${LITERATURE_DATA_DIR:-data/experiment} tsx scripts/experiment.ts",
+    "paper:data": "tsx scripts/paper-data.ts",
+    "paper:rewrite": "LITERATURE_DATA_DIR=data/paper-rewrite tsx scripts/paper-rewrite.ts",
+    "paper": "typst compile --root . paper/main.typ paper/main.pdf"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.0.3",
+    "drizzle-orm": "^0.45.4",
+    "next": "16.4.3",
+    "openai": "^7.43.0",
+    "page-flip": "2.0.7",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.3",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "concurrently": "^10.0.6",
+    "drizzle-kit": "^0.31.11",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.3",
+    "postcss": "^8.5.31",
+    "tailwindcss": "^4",
+    "tsx": "^4.23.15",
+    "typescript": "^5"
+  },
+  "packageManager": "pnpm@10.28.0",
+  "type": "module"
+}
