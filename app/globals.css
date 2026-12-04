@@ -307,8 +307,13 @@ math, .math { font-family: var(--font-math), 'STIX Two Math', 'Cambria Math', ma
 .book-stage.is-portrait.is-closed .case { opacity: 0; }
 .book-stage.is-portrait .case::before, .book-stage.is-portrait .case::after, .book-stage.is-portrait .page-edge, .book-stage.is-portrait .ribbon { display: none; }
 
-/* Paper: grain, a gutter that curves into the binding, a faint bow highlight. */
-.bk-page { overflow: hidden; background-color: var(--paper); background-image: var(--grain); }
+/* Paper: a textured sheet (formation, fibres, tooth; drawn by scripts/paper-texture.ts and multiplied
+   over the stock colour), a gutter that curves into the binding, a faint bow highlight. The 1024 px tile
+   is shown at 512 px, so it stays sharp on high-density screens. */
+:root { --paper-texture: url('/paper.webp'); --paper-tile: 512px 512px; }
+.bk-page { overflow: hidden; background-color: var(--paper); background-image: var(--paper-texture); background-size: var(--paper-tile); background-blend-mode: multiply; }
+/* Facing pages take different parts of the tile, so a spread never shows the same fibres twice. */
+.bk-page--recto { background-position: 211px 137px; }
 .bk-page::after { content: ''; position: absolute; inset: 0; z-index: 2; pointer-events: none; }
 .bk-page--verso::after { background: linear-gradient(270deg, #00000030 0, #00000012 2.4%, #0000 8%), linear-gradient(270deg, #0000 9%, #ffffff47 13%, #0000 22%), linear-gradient(90deg, #0000000f, #0000 2%); }
 .bk-page--recto::after { background: linear-gradient(90deg, #00000030 0, #00000012 2.4%, #0000 8%), linear-gradient(90deg, #0000 9%, #ffffff47 13%, #0000 22%), linear-gradient(270deg, #0000000f, #0000 2%); }
@@ -430,7 +435,8 @@ math, .math { font-family: var(--font-math), 'STIX Two Math', 'Cambria Math', ma
 .writing-edge { position: absolute; z-index: 1; top: 3px; bottom: 3px; background: repeating-linear-gradient(90deg, #e6e0d2 0 1px, #fbf8f1 1px 2.4px); transition: width 1.2s cubic-bezier(.45, .05, .25, 1); }
 .writing-edge-left { right: 100%; width: calc(3px + var(--done) * 11px); border-radius: 2px 0 0 2px; }
 .writing-edge-right { left: 100%; width: calc(14px - var(--done) * 11px); border-radius: 0 2px 2px 0; }
-.writing-page { position: relative; z-index: 2; overflow: hidden; isolation: isolate; background-color: var(--paper); background-image: var(--grain); }
+.writing-page { position: relative; z-index: 2; overflow: hidden; isolation: isolate; background-color: var(--paper); background-image: var(--paper-texture); background-size: var(--paper-tile); background-blend-mode: multiply; }
+.writing-right { background-position: 211px 137px; }
 .writing-left { border-radius: 3px 0 0 3px; box-shadow: inset -30px 0 34px -30px #00000033; }
 .writing-right { border-radius: 0 3px 3px 0; box-shadow: inset 30px 0 34px -30px #00000033; }
 .writing-col { position: absolute; top: 0; bottom: 0; -webkit-mask-image: linear-gradient(transparent, #000 11%, #000 89%, transparent); mask-image: linear-gradient(transparent, #000 11%, #000 89%, transparent); }
