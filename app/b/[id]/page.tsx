@@ -56,6 +56,7 @@ export default async function BookPage({ params }: { params: Promise<{ id: strin
         {job.status === 'done' && (
           <div className="actions">
             <a href={`/api/books/${id}/markdown`}>Markdown</a>
+            <a href={`/api/books/${id}/docx`}>Word</a>
             <PrintButton />
           </div>
         )}
